@@ -1,0 +1,10 @@
+# Build artifacts
+/bin/
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# Editor config
+.vscode/
